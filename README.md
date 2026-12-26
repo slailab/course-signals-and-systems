@@ -9,17 +9,17 @@ Prentice Hall.
 
 | File | Content |
 |---|---|
-| [ch00 Introduction.pdf](ch00%20Introduction.pdf) | Course overview |
-| [ch01 Signals and systems.pdf](ch01%20Signals%20and%20systems.pdf) | Signals, basic signals, systems and their properties |
-| [ch02 LTI systems.pdf](ch02%20LTI%20systems.pdf) | Linear time-invariant systems, convolution |
-| [ch03 Fourier series.pdf](ch03%20Fourier%20series.pdf) | Fourier series of periodic signals, filtering |
-| [ch04 CT Fourier transform.pdf](ch04%20CT%20Fourier%20transform.pdf) | Continuous-time Fourier transform |
-| [ch05 DT Fourier transform.pdf](ch05%20DT%20Fourier%20transform.pdf) | Discrete-time Fourier transform |
-| [ch06 TF characterization.pdf](ch06%20TF%20characterization.pdf) | Time and frequency characterization of signals and systems |
-| [ch07 Sampling.pdf](ch07%20Sampling.pdf) | Sampling and reconstruction, aliasing |
-| [ch09-10 Laplace and z-transform.pdf](ch09-10%20Laplace%20and%20z-transform.pdf) | Overview of the Laplace transform and the z-transform |
-| [Summary.pdf](Summary.pdf) | Course summary |
-| [EEE2060-02.pdf](EEE2060-02.pdf) | Syllabus |
+| [00-introduction.pdf](00-introduction.pdf) | Course overview |
+| [01-signals-and-systems.pdf](01-signals-and-systems.pdf) | Signals, basic signals, systems and their properties |
+| [02-lti-systems.pdf](02-lti-systems.pdf) | Linear time-invariant systems, convolution |
+| [03-fourier-series.pdf](03-fourier-series.pdf) | Fourier series of periodic signals, filtering |
+| [04-ct-fourier-transform.pdf](04-ct-fourier-transform.pdf) | Continuous-time Fourier transform |
+| [05-dt-fourier-transform.pdf](05-dt-fourier-transform.pdf) | Discrete-time Fourier transform |
+| [06-time-frequency-characterization.pdf](06-time-frequency-characterization.pdf) | Time and frequency characterization of signals and systems |
+| [07-sampling.pdf](07-sampling.pdf) | Sampling and reconstruction, aliasing |
+| [08-laplace-z-transform.pdf](08-laplace-z-transform.pdf) | Overview of the Laplace transform and the z-transform (Ch. 9–10) |
+| [09-summary.pdf](09-summary.pdf) | Course summary |
+| [syllabus.pdf](syllabus.pdf) | Syllabus |
 
 ## License
 
