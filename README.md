@@ -5,12 +5,12 @@ Instructor: Eunwoo Song ([SLAI Lab](https://slai.yonsei.ac.kr/)).
 
 **[Course page →](https://slailab.github.io/course-signals-and-systems/)**
 
-## Lecture materials
+## Lecture slides
 
 The slides follow Oppenheim & Willsky, *Signals and Systems*, 2nd ed.
 The [syllabus](syllabus.pdf) is also available.
 
-| No. | Lecture slides |
+| No. | Title |
 |---|---|
 | 00 | [Introduction](00-introduction.pdf)<br><sub>Course overview</sub> |
 | 01 | [Signals and systems](01-signals-and-systems.pdf)<br><sub>Basic signals · System properties</sub> |
