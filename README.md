@@ -1,14 +1,14 @@
 # Signals and Systems
 
-Lecture slides for EEE2060 Signals and Systems at [Yonsei University](https://ee.yonsei.ac.kr/), Fall 2026.
+Lecture slides for EEE2060 Signals and Systems at [Yonsei University](https://ee.yonsei.ac.kr/), Fall 2026.\
 Instructor: Eunwoo Song ([SLAI Lab](https://slai.yonsei.ac.kr/)).
 
 Course page: <https://slailab.github.io/course-signals-and-systems/>
 
 ## Lecture materials
 
-The slides follow A. V. Oppenheim, A. S. Willsky and S. H. Nawab, *Signals and Systems*, 2nd ed.,
-Prentice Hall. The [syllabus](syllabus.pdf) is also available.
+The slides follow Oppenheim & Willsky, *Signals and Systems*, 2nd ed.
+The [syllabus](syllabus.pdf) is also available.
 
 | No. | Lecture slides |
 |---|---|
