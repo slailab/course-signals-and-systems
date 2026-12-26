@@ -24,4 +24,4 @@ Prentice Hall.
 ## License
 
 The lecture materials are licensed under
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see [LICENSE](LICENSE)).
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (see [LICENSE](https://github.com/slailab/course-signals-and-systems/blob/dev/LICENSE)).
