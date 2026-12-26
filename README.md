@@ -3,7 +3,7 @@
 Lecture slides for EEE2060 Signals and Systems at [Yonsei University](https://ee.yonsei.ac.kr/), Fall 2026.\
 Instructor: Eunwoo Song ([SLAI Lab](https://slai.yonsei.ac.kr/)).
 
-Course page: <https://slailab.github.io/course-signals-and-systems/>
+**[Course page →](https://slailab.github.io/course-signals-and-systems/)**
 
 ## Lecture materials
 
